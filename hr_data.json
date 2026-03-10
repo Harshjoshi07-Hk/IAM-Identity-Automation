@@ -1,0 +1,5 @@
+[
+    {"username": "rsharma", "firstName": "Raj", "lastName": "Sharma", "email": "raj@example.com", "enabled": true},
+    {"username": "asmit", "firstName": "Alice", "lastName": "Smith", "email": "alice@example.com", "enabled": true},
+    {"username": "vjoshi", "firstName": "Vikram", "lastName": "Joshi", "email": "vikram@example.com", "enabled": false}
+]
